@@ -6,7 +6,19 @@ def sub(a, b):
     return a - b
 
 
-result1 = add(4, 5)
-result2 = sub(4, 1)
+def mul(a, b):
+    return a * b
 
-print(result1, result2)
+
+app = type('App', (), {
+    'add': add,
+    'sub': sub,
+    'mul': mul})()
+
+
+if __name__ == '__main__':
+    result1 = add(4, 5)
+    result2 = sub(4, 1)
+    result3 = mul(4, 2)
+
+    print(result1, result2, result3)
